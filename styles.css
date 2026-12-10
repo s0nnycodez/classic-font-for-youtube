@@ -1,0 +1,25 @@
+/* Import Roboto from Google Fonts so it works even if not installed locally */
+@import url('https://googleapis.com');
+
+:root,
+html,
+body,
+ytd-app,
+ytd-watch-flexy,
+ytd-rich-grid-renderer {
+  --yt-font-family: "Roboto", "Arial", sans-serif !important;
+  --yt-sans-font-family: "Roboto", "Arial", sans-serif !important;
+}
+
+/* Override video titles, headers, and general UI text */
+h1, h2, h3, h4,
+#video-title,
+.ytd-watch-metadata,
+yt-formatted-string,
+span,
+a,
+button,
+input,
+textarea {
+  font-family: "Roboto", "Arial", sans-serif !important;
+}

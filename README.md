@@ -17,8 +17,7 @@ Signing the extension with a free Apple ID keeps it permanently enabled in Safar
 1. Install Xcode from the Mac App Store.
 2. Open Xcode > Settings > Accounts and sign in with your Apple ID (free Personal Team works).
 3. Download and extract classic-font-for-youtube-1.0.zip into a normal folder (like ~/Extensions/classic-font-for-youtube).
-4. Open Terminal and run:bash
-xcrun safari-web-extension-converter ~/Extensions/classic-font-for-youtube --macos-only
+4. Open Terminal and run: xcrun safari-web-extension-converter ~/Extensions/classic-font-for-youtube --macos-only
 Use code with caution.
 5. Follow the Terminal prompts to set a unique bundle identifier (e.g., com.yourname.classicfontyoutube), and wait for Xcode to open the generated project.
 6. In Xcode's left sidebar, click the top-level Classic Font for YouTube project icon, then configure signing for both targets under TARGETS:
